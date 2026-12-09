@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+  </defs>
+  <!-- Background Card -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)" />
+  <rect x="12" y="12" width="376" height="276" rx="12" fill="none" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6" />
+
+  <!-- Center Icon: Photo / Landscape with slash -->
+  <g transform="translate(160, 95)" stroke="#94a3b8" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="80" height="64" rx="8" />
+    <circle cx="26" cy="24" r="7" />
+    <path d="M4 56 L30 32 L50 50 L62 40 L76 54" />
+  </g>
+
+  <!-- "NO IMAGE" label -->
+  <text x="200" y="200" text-anchor="middle" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="2">
+    NO IMAGE
+  </text>
+  <text x="200" y="222" text-anchor="middle" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">
+    Photo not uploaded yet
+  </text>
+</svg>

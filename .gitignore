@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep *.example templates)
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.production.example
+
+# Build & cache outputs
+dist/
+dist-ssr/
+.wrangler/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.sw?
+
+# Unrelated local scripts
+Optimize_Valorant_Network.bat
+Restore_Network_Defaults.bat
